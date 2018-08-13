@@ -5,6 +5,9 @@ This wiki is under construction :hammer::wrench:
 # About SiB Colombia
 
 # Starting with Open Refine
+Previous experience in open refine is not needed, to be ready to use the Biodiversity Data Quality scripts you only need to [install OpenRefine](https://github.com/OpenRefine/OpenRefine/wiki/Installation-Instructions) and check how to [upload your data](https://www.youtube.com/watch?v=lPN6fHjmzZA).
+
+
 
 # Biodiversity Data Quality Scripts
 
